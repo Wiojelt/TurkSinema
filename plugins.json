@@ -632,16 +632,16 @@
     "hash": "9af627a2d8745da0710a76ea6867ff81cdae53c415c6685e5d864e973e056e0d"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/DiziMom.cs3?v=0a9dda18b541",
-    "status": 3,
-    "version": 11,
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/DiziMom.cs3?v=9f0a59655896",
+    "status": 1,
+    "version": 12,
     "name": "DiziMom",
     "internalName": "DiziMom",
     "authors": [
       "Wiojelt"
     ],
     "description": "Dizi Mom · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 138629,
+    "fileSize": 138705,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
     "tvTypes": [
@@ -652,8 +652,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/DiziMom.png",
     "apiVersion": 1,
-    "fileHash": "sha256-0a9dda18b541163e905dfeab79af438db375df139d1b92659b07de3acfc18786",
-    "hash": "0a9dda18b541163e905dfeab79af438db375df139d1b92659b07de3acfc18786"
+    "fileHash": "sha256-9f0a59655896a9b1bfc832ff95a876367f730175af20630ab82adc9a4036ecb7",
+    "hash": "9f0a59655896a9b1bfc832ff95a876367f730175af20630ab82adc9a4036ecb7"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/DiziPalHub.cs3?v=dbdc3c873c07",
@@ -2456,13 +2456,13 @@
   {
     "name": "WebDramaTurkey",
     "internalName": "WebDramaTurkey",
-    "version": 10,
+    "version": 11,
     "description": "WebDramaTurkey · Asya ve Kore dizileri, Çin, Japon dizileri ve filmleri tek sağlayıcıda.",
     "authors": [
       "Wiojelt"
     ],
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/WebDramaTurkey.cs3?v=a6711d784bc0",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/WebDramaTurkey.cs3?v=28bcd85f3102",
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/WebDramaTurkey.svg",
     "tvTypes": [
       "AsianDrama",
@@ -2472,10 +2472,10 @@
     ],
     "language": "tr",
     "status": 1,
-    "fileSize": 140524,
-    "fileHash": "sha256-a6711d784bc0f995b8dac2c899ec4bcd36138052e6e403522d2855238942d9a2",
+    "fileSize": 146269,
+    "fileHash": "sha256-28bcd85f3102b983a77f7e3ab215bbf91f0a278c2772fb07f7ba6bc05e5eb5eb",
     "apiVersion": 1,
-    "hash": "a6711d784bc0f995b8dac2c899ec4bcd36138052e6e403522d2855238942d9a2"
+    "hash": "28bcd85f3102b983a77f7e3ab215bbf91f0a278c2772fb07f7ba6bc05e5eb5eb"
   },
   {
     "name": "AsyaWatch",
@@ -2764,5 +2764,49 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=wfilmizle.click&sz=128",
     "apiVersion": 1,
     "fileHash": "sha256-bd878abbac6dd544a9cf6dd96f7c7dc1826d202cd81bb3c40209cbcf88e94cdc"
+  },
+  {
+    "name": "DiziKorea",
+    "internalName": "DiziKorea",
+    "version": 10,
+    "status": 1,
+    "fileSize": 128877,
+    "fileHash": "sha256-e2d6cc1031b5ace39dfa097d9429fe1b529882f71545f7f87018a4e8344d8890",
+    "hash": "e2d6cc1031b5ace39dfa097d9429fe1b529882f71545f7f87018a4e8344d8890",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/DiziKorea.cs3?v=e2d6cc1031b5",
+    "description": "DiziKorea · Asya dizileri sağlayıcısı",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=dizikorea3.com&sz=128",
+    "tvTypes": [
+      "Movie",
+      "TvSeries",
+      "AsianDrama"
+    ],
+    "language": "tr",
+    "authors": [
+      "Wiojelt"
+    ],
+    "apiVersion": 1
+  },
+  {
+    "name": "Anizium",
+    "internalName": "Anizium",
+    "version": 2,
+    "status": 1,
+    "fileSize": 131591,
+    "fileHash": "sha256-f0b72d428ffe9198021f01c5956b3f0f3caa59c6b2dab6bb5e36cee244fe7add",
+    "hash": "f0b72d428ffe9198021f01c5956b3f0f3caa59c6b2dab6bb5e36cee244fe7add",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/Anizium.cs3?v=f0b72d428ffe",
+    "description": "Anizium · 4K ve 2K dublajlı anime sağlayıcısı",
+    "iconUrl": "https://x.anizium.co/assets/index/img/embed-logo.png",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "language": "tr",
+    "authors": [
+      "Wiojelt"
+    ],
+    "apiVersion": 1
   }
 ]
