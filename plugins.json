@@ -2808,5 +2808,26 @@
       "Wiojelt"
     ],
     "apiVersion": 1
+  },
+  {
+    "name": "TurkAnime",
+    "internalName": "TurkAnime",
+    "version": 9,
+    "status": 1,
+    "fileSize": 125634,
+    "fileHash": "sha256-c0414e91cd833440ca05ac243881479e65b549ed5bdd0a64b8b34bd6bb4f3523",
+    "hash": "c0414e91cd833440ca05ac243881479e65b549ed5bdd0a64b8b34bd6bb4f3523",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/TurkAnime.cs3?v=c0414e91cd83",
+    "description": "TurkAnime · Anime sağlayıcısı",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=turkanime.to&sz=128",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie"
+    ],
+    "language": "tr",
+    "authors": [
+      "Wiojelt"
+    ],
+    "apiVersion": 1
   }
 ]

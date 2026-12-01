@@ -4,11 +4,11 @@
   "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/logo.png",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/plugins.json?t=1795951537"
+    "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/plugins.json?t=1796154355"
   ],
-  "lastUpdated": 1795951537,
+  "lastUpdated": 1796154355,
   "version": 4,
   "pluginCount": 122,
-  "timestamp": 1795951537,
+  "timestamp": 1796154355,
   "pluginVersion": 2
 }
