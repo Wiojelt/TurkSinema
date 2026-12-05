@@ -2391,16 +2391,16 @@
     "fileHash": "sha256-d9f1b031cecf5b9740ef530c679ab31308971bea21a1d4f90ea1f8e45c7449c8"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Wfilmizle.cs3",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/Wfilmizle.cs3?v=8596708419a6",
     "status": 3,
-    "version": 1,
+    "version": 2,
     "name": "Wfilmizle",
     "internalName": "Wfilmizle",
     "authors": [
       "Wiojelt"
     ],
     "description": "Wfilmizle · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 118964,
+    "fileSize": 118968,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
     "tvTypes": [
@@ -2408,7 +2408,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=wfilmizle.click&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-bd878abbac6dd544a9cf6dd96f7c7dc1826d202cd81bb3c40209cbcf88e94cdc"
+    "fileHash": "sha256-8596708419a63fe973055feaed0a802c8494bf952fa45eaeb220e8bb8e23d885",
+    "hash": "8596708419a63fe973055feaed0a802c8494bf952fa45eaeb220e8bb8e23d885"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/WioCinema.cs3",
