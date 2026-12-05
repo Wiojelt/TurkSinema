@@ -646,16 +646,16 @@
     "fileHash": "sha256-41fb36a2557a45666a5392b0fcb895838010db04941875e008f940ff130badf2"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DiziMom.cs3",
-    "status": 3,
-    "version": 12,
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/DiziMom.cs3?v=e2a05cdbf7e6",
+    "status": 1,
+    "version": 13,
     "name": "DiziMom",
     "internalName": "DiziMom",
     "authors": [
       "Wiojelt"
     ],
     "description": "Dizi Mom · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 138705,
+    "fileSize": 138702,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
     "tvTypes": [
@@ -666,7 +666,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/providers/DiziMom.png",
     "apiVersion": 1,
-    "fileHash": "sha256-9f0a59655896a9b1bfc832ff95a876367f730175af20630ab82adc9a4036ecb7"
+    "fileHash": "sha256-e2a05cdbf7e65273cb1405f1efc7cb8387f524e627896df07ad3f728d7bb945f",
+    "hash": "e2a05cdbf7e65273cb1405f1efc7cb8387f524e627896df07ad3f728d7bb945f"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DiziPalHub.cs3",
@@ -974,16 +975,16 @@
     "fileHash": "sha256-dcb1493634acbe862a242a31418940ccc00fac5833ae9a28d7ccda30c5a5504f"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/FilmMakinesi.cs3",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/FilmMakinesi.cs3?v=25de26daef91",
     "status": 1,
-    "version": 10,
+    "version": 11,
     "name": "FilmMakinesi",
     "internalName": "FilmMakinesi",
     "authors": [
       "Wiojelt"
     ],
     "description": "Film Makinesi · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 126766,
+    "fileSize": 126780,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
     "tvTypes": [
@@ -994,7 +995,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=filmmakinesi.co&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-524d6fd7772c8eadb78d79cfd953cd862f80f36fae244879f4cc29e45ea70ce6"
+    "fileHash": "sha256-25de26daef9117c8cf8ef7897b8583ce4c0713a6bef70a55bb21d5ab0591021d",
+    "hash": "25de26daef9117c8cf8ef7897b8583ce4c0713a6bef70a55bb21d5ab0591021d"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/FilmModu.cs3",
@@ -1102,16 +1104,16 @@
     "fileHash": "sha256-024cbf262288fecd887d4b8f7ee4c6f24c3f1be0c79c3d15aada366ec2b3a6b6"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/FullHDFilmizlesene.cs3",
-    "status": 3,
-    "version": 12,
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/FullHDFilmizlesene.cs3?v=db8125c0bf58",
+    "status": 1,
+    "version": 13,
     "name": "FullHDFilmizlesene",
     "internalName": "FullHDFilmizlesene",
     "authors": [
       "Wiojelt"
     ],
     "description": "Full H D Filmizlesene · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 144387,
+    "fileSize": 144516,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
     "tvTypes": [
@@ -1122,7 +1124,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.fullhdfilmizlesene.now&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-df8364de8db7194088baa7495b4a28432fc381982d637bb30f322d212907b1ae"
+    "fileHash": "sha256-db8125c0bf58295ab9e95c3d72bdcdda3a0ccd49e00d7f51efa48d62f3b9f799",
+    "hash": "db8125c0bf58295ab9e95c3d72bdcdda3a0ccd49e00d7f51efa48d62f3b9f799"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/GreatDrama.cs3",
@@ -1348,16 +1351,16 @@
     "fileHash": "sha256-aaea1ad40d359bd4c378e77325f9993b4ccf7791f553842fa4738815d77ae812"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/JetFilmizle.cs3",
-    "status": 3,
-    "version": 9,
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/JetFilmizle.cs3?v=37daed5175cc",
+    "status": 1,
+    "version": 10,
     "name": "JetFilmizle",
     "internalName": "JetFilmizle",
     "authors": [
       "Wiojelt"
     ],
     "description": "Jet Filmizle · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 130438,
+    "fileSize": 130434,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
     "tvTypes": [
@@ -1368,7 +1371,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=jetfilmizle.app&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-5ddb64488f889ff536b4b5bf1f8ecb87abcf32a6da921218f68ccfe76a5034a5"
+    "fileHash": "sha256-37daed5175cc7c5adab05d12fde6df247bc78cfe0129ecc56bd10a8c6c1d0c0a",
+    "hash": "37daed5175cc7c5adab05d12fde6df247bc78cfe0129ecc56bd10a8c6c1d0c0a"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Konflix.cs3",
@@ -2514,11 +2518,22 @@
     "fileHash": "sha256-761719ee139e2a0a287f4fcbd24cc44f345488cfe0b7dcf9842c470d370f851d"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/YesilCamTv.cs3",
-    "status": 3,
-    "version": 1,
-    "name": "YesilCamTv",
-    "internalName": "YesilCamTv",
+    "name": "Anizium",
+    "internalName": "Anizium",
+    "version": 3,
+    "status": 1,
+    "fileSize": 136137,
+    "fileHash": "sha256-cab08f7b3ee7abb06482368e40d1f7294aa56f980e26b72bcc9bf0d5f19238d6",
+    "hash": "cab08f7b3ee7abb06482368e40d1f7294aa56f980e26b72bcc9bf0d5f19238d6",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/Anizium.cs3?v=cab08f7b3ee7",
+    "description": "Anizium · 4K ve 2K dublajlı anime sağlayıcısı",
+    "iconUrl": "https://x.anizium.co/assets/index/img/embed-logo.png",
+    "tvTypes": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "language": "tr",
     "authors": [
       "Wiojelt"
     ],
