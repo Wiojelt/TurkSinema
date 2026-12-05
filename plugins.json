@@ -2526,27 +2526,17 @@
     "fileHash": "sha256-cab08f7b3ee7abb06482368e40d1f7294aa56f980e26b72bcc9bf0d5f19238d6",
     "hash": "cab08f7b3ee7abb06482368e40d1f7294aa56f980e26b72bcc9bf0d5f19238d6",
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/Anizium.cs3?v=cab08f7b3ee7",
-    "description": "Anizium · 4K ve 2K dublajlı anime sağlayıcısı",
-    "iconUrl": "https://x.anizium.co/assets/index/img/embed-logo.png",
+    "description": "Yeşilçam TV · Klasik Türk Sineması, Kemal Sunal, Cüneyt Arkın arşivi",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=yesilcamtv.com.tr&sz=128",
     "tvTypes": [
-      "Anime",
-      "AnimeMovie",
-      "OVA"
+      "Movie"
     ],
     "language": "tr",
     "authors": [
       "Wiojelt"
     ],
-    "description": "Yeşilçam TV · Klasik Türk Sineması, Kemal Sunal, Cüneyt Arkın arşivi",
-    "fileSize": 116590,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-    "language": "tr",
-    "tvTypes": [
-      "Movie"
-    ],
-    "iconUrl": "https://www.google.com/s2/favicons?domain=yesilcamtv.com.tr&sz=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-b628504104d7cff10a53ce2c1ca8058fe3d01176923188fbdd6c7951339be67c"
+    "apiVersion": 1
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Youku.cs3",
