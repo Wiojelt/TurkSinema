@@ -68,14 +68,14 @@
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/AnizmProvider.cs3",
     "status": 1,
-    "version": 24,
+    "version": 25,
     "name": "AnizmProvider",
     "internalName": "AnizmProvider",
     "authors": [
       "Wiojelt"
     ],
     "description": "Anizm (anizm.com.tr) · Türkçe altyazılı anime sağlayıcısı",
-    "fileSize": 118266,
+    "fileSize": 122533,
     "repositoryUrl": "https://github.com/Wiojelt/test",
     "language": "tr",
     "tvTypes": [
@@ -85,7 +85,7 @@
     ],
     "iconUrl": "https://anizm.com.tr/images/logo_128x128.png",
     "apiVersion": 1,
-    "fileHash": "sha256-9b6c81bd580ab58955ebabceb85a0cd4a714c3685e296d91770e72c90122af08"
+    "fileHash": "sha256-27ff4d4a99176ca7beabc613566e809b0681d7f6b4b8306efbd3450f9591c55d"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/ArcanaDrama.cs3",
@@ -2521,11 +2521,11 @@
   {
     "name": "Anizium",
     "internalName": "Anizium",
-    "version": 3,
+    "version": 4,
     "status": 1,
-    "fileSize": 136137,
-    "fileHash": "sha256-cab08f7b3ee7abb06482368e40d1f7294aa56f980e26b72bcc9bf0d5f19238d6",
-    "hash": "cab08f7b3ee7abb06482368e40d1f7294aa56f980e26b72bcc9bf0d5f19238d6",
+    "fileSize": 136934,
+    "fileHash": "sha256-dcf7907863f66a8a8740d9916f633d5acfe2156072792c2b8dc411be0cad893d",
+    "hash": "dcf7907863f66a8a8740d9916f633d5acfe2156072792c2b8dc411be0cad893d",
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/Anizium.cs3?v=cab08f7b3ee7",
     "description": "Yeşilçam TV · Klasik Türk Sineması, Kemal Sunal, Cüneyt Arkın arşivi",
     "iconUrl": "https://www.google.com/s2/favicons?domain=yesilcamtv.com.tr&sz=128",
