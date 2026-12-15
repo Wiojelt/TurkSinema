@@ -1149,7 +1149,7 @@
     "fileHash": "sha256-a6094f4b6903bbe31cd62bbfb106a2651793c47ad9a62aa0b66254b681a60b01"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/HDFilmCehennemi.cs3?v=bb0addd33265",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/HDFilmCehennemi.cs3?v=6d8c61f37763",
     "status": 3,
     "version": 9,
     "name": "HDFilmCehennemi",
@@ -1158,7 +1158,7 @@
       "Wiojelt"
     ],
     "description": "H D Film Cehennemi · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 130333,
+    "fileSize": 130319,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
     "tvTypes": [
@@ -1169,7 +1169,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.hdfilmcehennemi.nl&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-bb0addd3326511c315bf2d84608a7e6a21ff528c2363c89bec004b6f2584b8d4",
+    "fileHash": "sha256-6d8c61f377633fceb74bae047c7ad1544a3c33b90e30e7d6037e2adf15b35ae0",
     "hash": "bb0addd3326511c315bf2d84608a7e6a21ff528c2363c89bec004b6f2584b8d4"
   },
   {
