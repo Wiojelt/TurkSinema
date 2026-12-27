@@ -2282,16 +2282,16 @@
     "fileHash": "sha256-0f612ac1bf7daf25b5654be85fafdeaa6de804d1a0b95108c2f598bcad547222"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/TurkceCizgiFilmArsivi.cs3",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/TurkceCizgiFilmArsivi.cs3?v=2acf68e2a888",
     "status": 1,
-    "version": 1,
+    "version": 2,
     "name": "TurkceCizgiFilmArsivi",
     "internalName": "TurkceCizgiFilmArsivi",
     "authors": [
       "Wiojelt"
     ],
     "description": "WioKids · Turkcecizgifilmarsivi.online çizgi film ve animasyon arşivi",
-    "fileSize": 115472,
+    "fileSize": 116763,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
     "tvTypes": [
@@ -2301,7 +2301,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=turkcecizgifilmarsivi.online&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-556d4706828c0be6161a081204984dcb5aa9d38f5a964477b9674a007de33638"
+    "fileHash": "sha256-2acf68e2a88851fd1aa8adcd72227d2c40ca6e45405a26364694168dd0300407"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Velarium.cs3",
