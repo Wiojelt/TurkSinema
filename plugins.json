@@ -260,16 +260,16 @@
     "fileHash": "sha256-c93c277087db9c676d75bed6ff92997166244f12466ca7998b838a76722b443f"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/CizgiFilmIzleInfo.cs3",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/CizgiFilmIzleInfo.cs3?v=6a99b92fa2e0",
     "status": 1,
-    "version": 3,
+    "version": 4,
     "name": "CizgiFilmIzleInfo",
     "internalName": "CizgiFilmIzleInfo",
     "authors": [
       "Wiojelt"
     ],
     "description": "WioKids · Cizgifilmizle.info çizgi film arşivi",
-    "fileSize": 113481,
+    "fileSize": 113474,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
     "tvTypes": [
@@ -279,7 +279,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=cizgifilmizle.info&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-dffed30514a83bf6bf8913ad13f5fa6c0c12b9773f887c8df91aa61838cb39cb"
+    "fileHash": "sha256-6a99b92fa2e08f9ca51116dbe0a0491794a3c20d9faf4959028ceb795cff9e1d"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/CizgiFilmTv.cs3",
@@ -349,16 +349,16 @@
     "fileHash": "sha256-fcefb77f15800dbe3914241ab657ff7d852b5a0ccaab1b6eceece3538ac2d06e"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/CizgiSite.cs3",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/CizgiSite.cs3?v=91efbd9fb4d8",
     "status": 1,
-    "version": 3,
+    "version": 4,
     "name": "CizgiSite",
     "internalName": "CizgiSite",
     "authors": [
       "Wiojelt"
     ],
     "description": "WioKids · cizgi.site Türkçe çizgi film kaynağı",
-    "fileSize": 112073,
+    "fileSize": 112940,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
     "tvTypes": [
@@ -368,7 +368,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=cizgi.site&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-ccbbb47837d55a7eeb9f74a4ab50ea8d594105817b5a26ce70dd7141965cd0a8"
+    "fileHash": "sha256-91efbd9fb4d8509e3a6aec58aef487624f942af99dc8fabb48f3d77b47aa9628"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/CizgiVeDizi.cs3",
@@ -554,9 +554,9 @@
     "fileHash": "sha256-1d9e3fd4f293fc3eb092e087227e46dcbff67d6791cbd8e48314b3ff0375dff2"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DiziBol.cs3",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/DiziBol.cs3?v=1281abc31a1c",
     "status": 3,
-    "version": 8,
+    "version": 9,
     "name": "DiziBol",
     "internalName": "DiziBol",
     "authors": [
@@ -574,7 +574,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=dizibol.org&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-c830d713f2cbbfa245dfbb64093dabd69a527d02ce5e3cd204b09a49a2f7060f"
+    "fileHash": "sha256-1281abc31a1c0224a1aeea94a71db5d9b7f466d6c0e0b41e54dbc15a6a551a6f"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DiziBox.cs3",
@@ -623,16 +623,16 @@
     "fileHash": "sha256-a60a025d693fbe0c718dbd72c0a0bcdeecc7235ed686d0bfa3f77af172cfb493"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Dizilla.cs3",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/Dizilla.cs3?v=bdf3ebd59f1d",
     "status": 1,
-    "version": 18,
+    "version": 19,
     "name": "Dizilla",
     "internalName": "Dizilla",
     "authors": [
       "Wiojelt"
     ],
     "description": "Dizilla · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 276857,
+    "fileSize": 276871,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
     "tvTypes": [
@@ -643,7 +643,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=dizilla.club&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-41fb36a2557a45666a5392b0fcb895838010db04941875e008f940ff130badf2"
+    "fileHash": "sha256-bdf3ebd59f1db07f21c4c916bc82420ddfcd2eef6a3a102c3d75c4d7ccc5bc03"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/DiziMom.cs3?v=e2a05cdbf7e6",
@@ -670,16 +670,16 @@
     "hash": "e2a05cdbf7e65273cb1405f1efc7cb8387f524e627896df07ad3f728d7bb945f"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DiziPalHub.cs3",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/DiziPalHub.cs3?v=fca3acf6b07b",
     "status": 3,
-    "version": 29,
+    "version": 30,
     "name": "DiziPalHub",
     "internalName": "DiziPalHub",
     "authors": [
       "Wiojelt"
     ],
     "description": "DiziPal Hub · Son Bölümler, 1592, 2225, DDiziPal ve Orjinal 15 kaynakları tek merkezde",
-    "fileSize": 242650,
+    "fileSize": 242684,
     "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
     "language": "tr",
     "tvTypes": [
@@ -690,7 +690,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/assets/DiziPalHub.png",
     "apiVersion": 1,
-    "fileHash": "sha256-dbdc3c873c07758118ce656e50a23e43a0d2bad88b2caf66b39f6ed2cfefcb37"
+    "fileHash": "sha256-fca3acf6b07b9933aa3b0575a46c2dec8d805f29e6df35e5d69dda2a19144305"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DiziPalOriginal.cs3",
@@ -1037,16 +1037,16 @@
     "fileHash": "sha256-36855268c2b2209f2b512bfc75d8a0720231c6f73b679bcd6880057ee3941632"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/FlixNetwork.cs3",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/FlixNetwork.cs3?v=5d783e230ec7",
     "status": 3,
-    "version": 7,
+    "version": 8,
     "name": "FlixNetwork",
     "internalName": "FlixNetwork",
     "authors": [
       "Wiojelt"
     ],
     "description": "Flix Network · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 117673,
+    "fileSize": 117700,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
     "tvTypes": [
@@ -1057,19 +1057,19 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=flixnetwork.is&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-fabfd970e732bb705d7c1317c464b009f7cad3079fab3f4c327964998bbc13d5"
+    "fileHash": "sha256-5d783e230ec769bb98114dbdb608dc3e2fcb34cc90a972fe1364f2e09473a600"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/FreeDrama.cs3",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/FreeDrama.cs3?v=4964370397db",
     "status": 1,
-    "version": 5,
+    "version": 6,
     "name": "FreeDrama",
     "internalName": "FreeDrama",
     "authors": [
       "Wiojelt"
     ],
     "description": "freeDRAMA · 1080p Full HD dikey kısa diziler ve trend bölümler (FreeReels API).",
-    "fileSize": 116977,
+    "fileSize": 116983,
     "repositoryUrl": "https://github.com/Wiojelt/WioDrama",
     "language": "tr",
     "tvTypes": [
@@ -1078,7 +1078,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioDrama/main/assets/freeDRAMA.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d2685bb6b24e73bf5b9a0faeeee1ada54b69f0b7ee50c543306de5c93417d79c"
+    "fileHash": "sha256-4964370397db14b23b1f77aeade2acf7451d71f1c52573bce5015fa18b267a59"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/FullHDFilm.cs3",
@@ -1149,16 +1149,16 @@
     "fileHash": "sha256-a6094f4b6903bbe31cd62bbfb106a2651793c47ad9a62aa0b66254b681a60b01"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/HDFilmCehennemi.cs3?v=6d8c61f37763",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/HDFilmCehennemi.cs3?v=09c5bc1e645a",
     "status": 3,
-    "version": 9,
+    "version": 10,
     "name": "HDFilmCehennemi",
     "internalName": "HDFilmCehennemi",
     "authors": [
       "Wiojelt"
     ],
     "description": "H D Film Cehennemi · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 130319,
+    "fileSize": 131272,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
     "tvTypes": [
@@ -1169,8 +1169,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.hdfilmcehennemi.nl&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-6d8c61f377633fceb74bae047c7ad1544a3c33b90e30e7d6037e2adf15b35ae0",
-    "hash": "bb0addd3326511c315bf2d84608a7e6a21ff528c2363c89bec004b6f2584b8d4"
+    "fileHash": "sha256-09c5bc1e645a3783e6073e8af83748d94fb8e3428c3df4f5c2bd997c31f6ba1c",
+    "hash": "sha256-09c5bc1e645a3783e6073e8af83748d94fb8e3428c3df4f5c2bd997c31f6ba1c"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/HDFilmDelisi.cs3",
@@ -1196,16 +1196,16 @@
     "fileHash": "sha256-937ba0a028f3946479c9bab7648e534f20c932d0e2e451e09fed473f250bcb67"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/HDFilmizleBest.cs3",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/HDFilmizleBest.cs3?v=3673ff2003f4",
     "status": 3,
-    "version": 1,
+    "version": 2,
     "name": "HDFilmizleBest",
     "internalName": "HDFilmizleBest",
     "authors": [
       "Wiojelt"
     ],
     "description": "H D Filmizle Best · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 119659,
+    "fileSize": 119632,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
     "tvTypes": [
@@ -1216,7 +1216,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=www.hdfilmizle.best&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-6ccbc0cdebb86c25a0b29fffca28f03f0530bba279113179a907cc6b300250b5"
+    "fileHash": "sha256-3673ff2003f45e1028adaf91cc7bd839bb875e5896b52e388827d753722d05c7"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/HDFilmIzleInk.cs3",
@@ -1352,16 +1352,16 @@
     "fileHash": "sha256-aaea1ad40d359bd4c378e77325f9993b4ccf7791f553842fa4738815d77ae812"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/JetFilmizle.cs3?v=37daed5175cc",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/JetFilmizle.cs3?v=fa3bea3d1436",
     "status": 1,
-    "version": 10,
+    "version": 11,
     "name": "JetFilmizle",
     "internalName": "JetFilmizle",
     "authors": [
       "Wiojelt"
     ],
     "description": "Jet Filmizle · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 130434,
+    "fileSize": 130423,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
     "tvTypes": [
@@ -1372,8 +1372,8 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=jetfilmizle.app&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-37daed5175cc7c5adab05d12fde6df247bc78cfe0129ecc56bd10a8c6c1d0c0a",
-    "hash": "37daed5175cc7c5adab05d12fde6df247bc78cfe0129ecc56bd10a8c6c1d0c0a"
+    "fileHash": "sha256-fa3bea3d14367f05931da68afb2d021a3f5ecdb2482a23536945802a9e189988",
+    "hash": "sha256-fa3bea3d14367f05931da68afb2d021a3f5ecdb2482a23536945802a9e189988"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Konflix.cs3",
@@ -2497,16 +2497,16 @@
     "fileHash": "sha256-40e0cb4fa9f8963653dfd4bd08cdd317f29090777e648a8ca34deed54844fbf7"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/YabanciDizi.cs3",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/YabanciDizi.cs3?v=226c51f50cbc",
     "status": 3,
-    "version": 7,
+    "version": 8,
     "name": "YabanciDizi",
     "internalName": "YabanciDizi",
     "authors": [
       "Wiojelt"
     ],
     "description": "Yabanci Dizi · TurkSinema ayrı sağlayıcı paketi",
-    "fileSize": 144493,
+    "fileSize": 144603,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
     "language": "tr",
     "tvTypes": [
@@ -2517,7 +2517,7 @@
     ],
     "iconUrl": "https://www.google.com/s2/favicons?domain=yabancidizi.news&sz=128",
     "apiVersion": 1,
-    "fileHash": "sha256-761719ee139e2a0a287f4fcbd24cc44f345488cfe0b7dcf9842c470d370f851d"
+    "fileHash": "sha256-226c51f50cbcce5b1e2c4c7c9188875841679b1edbd40cef31d29f89484257be"
   },
   {
     "name": "Anizium",
